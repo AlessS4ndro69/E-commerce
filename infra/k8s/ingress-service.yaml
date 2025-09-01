@@ -9,6 +9,7 @@ spec:
     tls:                                   # ← AGREGA ESTA SECCIÓN
     - hosts:
         - myappticketing.dev
+        - admin.myappticketing.dev   # 👈 agregado
       secretName: ticketing-tls
     rules:
         - host: myappticketing.dev
@@ -27,6 +28,14 @@ spec:
                     backend:
                         service:
                             name: tickets-service
+                            port:
+                                number: 3000
+
+                  - path: /api/products/?(.*)
+                    pathType: Prefix
+                    backend:
+                        service:
+                            name: products-service
                             port:
                                 number: 3000
 
@@ -51,5 +60,25 @@ spec:
                     backend:
                         service:
                             name: client-service
+                            port:
+                                number: 3000
+
+
+        - host: admin.myappticketing.dev
+          http:
+              paths:
+                  - path: /?(.*)
+                    pathType: Prefix
+                    backend:
+                        service:
+                            name: admin-client-service   # 👈 servicio admin
+                            port:
+                                number: 3000
+
+                  - path: /api/products/?(.*)
+                    pathType: Prefix
+                    backend:
+                        service:
+                            name: products-service
                             port:
                                 number: 3000

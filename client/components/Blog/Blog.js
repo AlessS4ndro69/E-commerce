@@ -16,7 +16,7 @@ export default ({currentUser}) => {
                         </div>
                         <div className="blog__item__text">
                             <ul>
-                                <li><i className="fa fa-calendar-o"></i> May 4,2019</li>
+                                <li><i className="fa fa-calendar-o"></i> Mayo 4,2025</li>
                                 <li><i className="fa fa-comment-o"></i> 5</li>
                             </ul>
                             <h5><a href="#">Cooking tips make cooking simple</a></h5>

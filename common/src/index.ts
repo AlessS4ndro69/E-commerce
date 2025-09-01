@@ -20,3 +20,6 @@ export * from "./events/OrderCancelledEvent";
 export * from "./events/OrderCreatedEvent";
 export * from "./events/ExpirationCompleteEvent";
 export * from "./events/PaymentCreatedEvent";
+export * from "./events/ProductCreatedEvent";
+export * from "./events/ProductUpdatedEvent";
+export * from "./events/ProductDeletedEvent";

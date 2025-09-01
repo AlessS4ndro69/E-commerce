@@ -8,7 +8,7 @@ import "../public/css/elegant-icons.css";
 import "../public/css/nice-select.css";
 import { UserContext } from "../context/UserContext";
 //import "../public/css/jquery-ui.min.css";
-import "../public/css/slicknav.min.css";
+//import "../public/css/slicknav.min.css";
 import MainLayout from "./layout";
 
 function MyApp({ Component, pageProps, currentUser }) {

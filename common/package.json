@@ -1,14 +1,17 @@
 {
-    "name": "@microservices-node-react/common",
-    "version": "1.0.10",
+    "name": "@alessandro69/common",
+    "version": "1.0.12",
     "description": "",
     "main": "./build/index.js",
     "types": "./build/index.d.ts",
     "files": [
         "build/**/*"
     ],
+    "publishConfig": {
+        "access": "public"
+    },
     "scripts": {
-        "clean": "del build/**/*",
+        "clean": "del-cli build",
         "build": "npm run clean && tsc"
     },
     "keywords": [],

@@ -10,7 +10,7 @@ export default () => {
                     <div className="breadcrumb__text">
                         <h2>Checkout</h2>
                         <div className="breadcrumb__option">
-                            <a href="./index.html">Home</a>
+                            <a href="./index.html">Inicio</a>
                             <span>Checkout</span>
                         </div>
                     </div>
@@ -22,57 +22,45 @@ export default () => {
         <div className="container">
             <div className="row">
                 <div className="col-lg-12">
-                    <h6><span className="icon_tag_alt"></span> Have a coupon? <a href="#">Click here</a> to enter your code
+                    <h6><span className="icon_tag_alt"></span> Canjear cupon? <a href="#">Clickea aqui</a> para ingresar tu codigo
                     </h6>
                 </div>
             </div>
             <div className="checkout__form">
-                <h4>Billing Details</h4>
+                <h4>Detalles de pago</h4>
                 <form action="#">
                     <div className="row">
                         <div className="col-lg-8 col-md-6">
                             <div className="row">
                                 <div className="col-lg-6">
                                     <div className="checkout__input">
-                                        <p>Fist Name<span>*</span></p>
+                                        <p>Nombre<span>*</span></p>
                                         <input type="text"/>
                                     </div>
                                 </div>
                                 <div className="col-lg-6">
                                     <div className="checkout__input">
-                                        <p>Last Name<span>*</span></p>
+                                        <p>Apellido<span>*</span></p>
                                         <input type="text"/>
                                     </div>
                                 </div>
                             </div>
                             <div className="checkout__input">
-                                <p>Country<span>*</span></p>
+                                <p>Ciudad<span>*</span></p>
                                 <input type="text"/>
                             </div>
                             <div className="checkout__input">
-                                <p>Address<span>*</span></p>
+                                <p>Dirección<span>*</span></p>
                                 <input type="text" placeholder="Street Address" className="checkout__input__add"/>
                                 <input type="text" placeholder="Apartment, suite, unite ect (optinal)"/>
                             </div>
                             <div className="checkout__input">
-                                <p>Town/City<span>*</span></p>
+                                <p>Calle<span>*</span></p>
                                 <input type="text"/>
                             </div>
-                            <div className="checkout__input">
-                                <p>Country/State<span>*</span></p>
-                                <input type="text"/>
-                            </div>
-                            <div className="checkout__input">
-                                <p>Postcode / ZIP<span>*</span></p>
-                                <input type="text"/>
-                            </div>
+                            
                             <div className="row">
-                                <div className="col-lg-6">
-                                    <div className="checkout__input">
-                                        <p>Phone<span>*</span></p>
-                                        <input type="text"/>
-                                    </div>
-                                </div>
+                                
                                 <div className="col-lg-6">
                                     <div className="checkout__input">
                                         <p>Email<span>*</span></p>
@@ -82,7 +70,7 @@ export default () => {
                             </div>
                             <div className="checkout__input__checkbox">
                                 <label for="acc">
-                                    Create an account?
+                                    Crear cuenta?
                                     <input type="checkbox" id="acc"/>
                                     <span className="checkmark"></span>
                                 </label>

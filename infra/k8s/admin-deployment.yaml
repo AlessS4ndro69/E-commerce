@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+    name: admin-client-deployment
+spec:
+    replicas: 1
+    selector:
+        matchLabels:
+            app: admin
+    template:
+        metadata:
+            labels:
+                app: admin
+        spec:
+            containers:
+                - name: admin
+                  image: alessandro943/microservices-admin-client # us.gcr.io/microservices-333218/client
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+    name: admin-client-service
+spec:
+    selector:
+        app: admin
+    ports:
+        - name: admin
+          protocol: TCP
+          port: 3000
+          targetPort: 3000

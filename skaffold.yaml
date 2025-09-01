@@ -32,6 +32,13 @@ build:
       sync:
         infer:
           - "src/**/*.ts"
+    - image: alessandro943/microservices-products
+      context: products
+      docker:
+        dockerfile: Dockerfile
+      sync:
+        infer:
+          - "src/**/*.ts"
 
     - image: alessandro943/microservices-orders
       context: orders
@@ -98,6 +105,29 @@ profiles:
       port: 9229
       localPort: 9229
 
+  - name: admin
+    build:
+      artifacts:
+        - image: alessandro943/microservices-admin-client
+          context: admin
+          docker:
+            dockerfile: Dockerfile
+          sync:
+            infer:
+              - "**/*.js"
+    deploy:
+      kubectl:
+        manifests:
+          - ./infra/k8s/admin-*.yaml
+          - ./infra/k8s/ingress-service.yaml
+          - ./infra/k8s/nats-deployment.yaml
+          - ./infra/k8s/jwt-secret.yaml
+
+    portForward:
+    - resourceType: deployment
+      resourceName: admin-deployment
+      port: 9229
+      localPort: 9229
 
   - name: tickets
     build:
@@ -113,6 +143,21 @@ profiles:
       kubectl:
         manifests:
           - ./infra/k8s/tickets-*.yaml
+
+  - name: products
+    build:
+      artifacts:
+        - image: alessandro943/microservices-products
+          context: products
+          docker:
+            dockerfile: Dockerfile
+          sync:
+            infer:
+              - "src/**/*.ts"
+    deploy:
+      kubectl:
+        manifests:
+          - ./infra/k8s/products-*.yaml
 
   - name: orders
     build:

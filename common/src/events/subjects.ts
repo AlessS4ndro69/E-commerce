@@ -5,4 +5,7 @@ export enum Subjects {
     OrderCancelled = "order:cancelled",
     ExpirationComplete = "expiration:complete",
     PaymentCreated = "payment:created",
+    ProductCreated = "product:created",
+    ProductUpdated = "product:updated",
+    ProductDeleted = "product:deleted",
 }
